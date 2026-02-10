@@ -133,8 +133,6 @@ Together, these mini-projects form one complete **CI/CD automation ecosystem**.
 5. ✅ Write Jenkinsfile (scripted pipeline)  
 6. ✅ Build & push Docker images to registries  
 7. ✅ Implement shared libraries  
-8. ✅ Switch pipelines from Scripted → Declarative  
-9. ✅ Add automated deployment stage    
 
 ---
 
